@@ -1,0 +1,179 @@
+html {    
+    background-color: whitesmoke;
+    font-family: Calibri;
+}
+
+h1 {
+    text-align: center;
+    font-family: Verdana;
+}
+
+h2 {
+    font-family: verdana;
+    font-size: small;
+    margin: 10px;
+}
+
+.contenedorImagenGrupo {
+    margin: auto;
+    width: 250px;
+}
+
+.imagen {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.contenedorDescripcion {
+    width: 500px;
+    height: 120px;
+    margin: 10px auto;
+    border-radius: 10px;
+    background-color: white;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    font-size: smaller;
+    text-align: justify;
+    margin: 0px 10px 10px 10px;
+}
+
+.contenedorFechas {
+    width: 500px;
+    height: 200px;
+    margin: 10px auto;
+    border-radius: 10px;
+    background-color: white;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+table {
+    border: 1px;
+    border-style: solid;
+    margin: 10px;
+}
+
+th,
+td {
+    border: 1px;
+    border-style: solid;
+    text-align: center;
+}
+
+.fila1 {
+    background-color: #B7CAB5;
+}
+
+.fila2 {
+    background-color: #D2DED1;
+}
+
+.fila3 {
+    background-color: #B7CAB5;
+}
+
+.contenedorForm {
+    width: 500px;
+    margin: 10px auto;
+    border-radius: 10px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding-top: 15px;
+}
+
+fieldset {
+    border: 2px solid #1E90FF;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+}
+
+legend {
+    color: #1E90FF;
+    font-weight: bold;
+}
+
+label {
+    font-size: smaller;
+    margin-left: 1px;
+}
+
+input {
+    width: 97.5%;
+    padding: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+select {
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.metodoPago {
+    display: flex;
+}
+
+.terminos {
+    display: flex;
+    margin-left: 3px;
+}
+
+.terminos label {
+    margin-top: 1px;
+}
+
+.terminos input {
+    width: 20px;
+}
+
+button {
+    background-color: #1E90FF;
+    color: white;
+    width: 50%;
+    margin-left: 125px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #7fb1e4;
+    cursor: pointer;
+}
+
+.confirmacion {
+    width: 500px;
+    border-radius: 10px;
+    background-color: white;
+    border-color: white;
+    margin: auto;
+}
+
+.confirmacionCompra {
+    font-size: larger;
+    margin-top: 50px;
+}
+
+.resConfirmacion {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 500px;
+    height: 30px;
+    padding-top: 11px;
+    padding-left: 10px;
+}
+
+.confLabel {
+    font-size: small;
+}

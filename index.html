@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>compra de entradas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <h1>ACDC</h1>
+    <div class="contenedorImagenGrupo">
+        <img src="img/grupo.jpeg" class="imagen" alt="foto de grupo">
+    </div>
+    <div class="contenedorDescripcion">
+        <h2>Descripción del Grupo</h2>
+        <p>AC/DC es una banda de hard rock británica-australiana, formada en 1973 en Australia por los hermanos
+            escoceses Malcolm Young y Angus Young y Dave Evans como vocalista.</p>
+    </div>
+    <div class="contenedorFechas">
+        <h2>Fechas de Conciertos</h2>
+        <table>
+            <tr>
+                <th>Fecha</th>
+                <th>Lugar</th>
+                <th>Hora</th>
+                <th>Precio</th>
+            </tr>
+            <tr class="fila1">
+                <td>25/07/25</td>
+                <td>Sevilla</td>
+                <td>21:00</td>
+                <td>50€</td>
+            </tr>
+            <tr class="fila2">
+                <td>17/04/25</td>
+                <td>Barcelona</td>
+                <td>20:30</td>
+                <td>110€</td>
+            </tr>
+            <tr class="fila3">
+                <td>08/11/25</td>
+                <td>Galicia</td>
+                <td>22:00</td>
+                <td>75€</td>
+            </tr>
+        </table>
+    </div>
+    
+    <form class="contenedorForm" action="#">
+        <h2>Compra tus Entradas</h2>
+        <fieldset class="detallesConcierto">
+            <legend>Datos Personales</legend>
+            <label for="nombre">Nombre:</label><input type="text" id="nombre">
+        </fieldset>
+
+        <fieldset class="detallesConcierto">
+            <legend>Detalles del Concierto</legend>
+            <label for="fecha">Fecha:</label><input type="date" id="fecha">
+            <label for="lugar">Lugar:</label>
+            <select id="lugar">
+                <option value="Sevilla">Sevilla</option>
+                <option value="Barcelona">Barcelona</option>
+                <option value="Galicia">Galicia</option>
+            </select>
+
+            <label for="cantidadEntradas">Cantidad de entradas:</label>
+            <select id="cantidadEntradas">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select>
+
+            <label for="categoria">Categoria:</label>
+            <select id="categoria">
+                <option value="General">General</option>
+                <option value="Preferente">Preferente</option>
+                <option value="Vip">Vip</option>
+            </select>
+        </fieldset>
+
+        <fieldset class="metodoPago">
+            <legend>Método de Pago</legend>
+            <div class="metodoPago">
+                <input type="radio" name="metodoPago" value="Transferencia" id="transferencia"><label for="transferencia">Transferencia</label>
+                <input type="radio" name="metodoPago" value="PayPal" id="paypal"><label for="paypal">PayPal</label>
+                <input type="radio" name="metodoPago" value="Bizum" id="bizum"><label for="bizum">Bizum</label>
+                <input type="radio" name="metodoPago" value="Tarjeta" id="tarjeta"><label for="tarjeta"> Tarjeta</label>
+            </div>
+        </fieldset>
+
+        <div class="terminos">
+            <input type="checkbox" id="terminos"><label for="terminos">Acepto los términos y condiciones</label>
+        </div>
+
+        <button type="button" id="confirmarBoton">Confirmar Compra</button>
+    </form>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
